@@ -1,0 +1,52 @@
+name: Kaynak öner
+description: PR açmadan listeye bir kaynak öner — küratör inceler ve uygunsa ekler.
+title: "Kaynak önerisi: "
+labels: ["kaynak-onerisi"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        PR açmak daha hızlıdır ([CONTRIBUTING.md](../blob/main/CONTRIBUTING.md)), ama bu form da yeterli.
+        Önermeden önce [aranabilir sitede](https://fevziegeyurtsevenler.github.io/awesome-ai-security-tr/) kaynağın zaten listede olup olmadığına bak.
+  - type: input
+    id: url
+    attributes:
+      label: Kaynağın adresi
+      placeholder: https://…
+    validations:
+      required: true
+  - type: dropdown
+    id: bolum
+    attributes:
+      label: Hangi bölüme?
+      options:
+        - 01 · Prompt Injection
+        - 02 · Jailbreak ve Red Teaming
+        - 03 · Guardrail ve Savunma
+        - 04 · Değerlendirme ve Standartlar
+        - 05 · Model ve Tedarik Zinciri
+        - 06 · Ajan, Araç ve MCP Güvenliği
+        - 07 · RAG ve Uygulama Güvenliği
+        - 08 · Türkçe Kaynaklar ve Veri Setleri
+        - 09 · Eğitim, Lab ve CTF
+        - 10 · Gerçek Dünya Olayları
+        - Emin değilim
+    validations:
+      required: true
+  - type: textarea
+    id: neden
+    attributes:
+      label: Neden bu listede olmalı?
+      description: 1-2 cümle. Ne olduğu ve okuyucunun neden tıklaması gerektiği. Sayı veriyorsan kaynakta geçtiği yer.
+    validations:
+      required: true
+  - type: dropdown
+    id: iliski
+    attributes:
+      label: Kaynakla ilişkin
+      options:
+        - İlişkim yok, okuyup beğendim
+        - Yazarı / geliştiricisiyim
+        - Çalıştığım kurumun kaynağı
+    validations:
+      required: true
