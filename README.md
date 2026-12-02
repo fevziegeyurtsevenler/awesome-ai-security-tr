@@ -55,16 +55,16 @@ Türkçe yapay zeka güvenliği için **kaynak dizini**. İngilizce awesome-list
 
 | # | Bölüm | Kapsam | Kaynak |
 |---|---|---|---|
-| 01 | [Prompt Injection](kaynaklar/01-prompt-injection.md) | Doğrudan/dolaylı injection, akademik literatür, tespit araçları | 24 |
-| 02 | [Jailbreak ve Red Teaming](kaynaklar/02-jailbreak-red-teaming.md) | Saldırı yöntemleri, otomasyon çerçeveleri, metodoloji, saldırı veri setleri | 30 |
-| 03 | [Guardrail ve Savunma](kaynaklar/03-guardrail-savunma.md) | Koruma katmanları, guard modelleri, PII maskeleme, aşırı-red problemi | 30 |
-| 04 | [Değerlendirme ve Standartlar](kaynaklar/04-degerlendirme-standartlar.md) | OWASP, ATLAS, NIST, ölçüt çerçeveleri, şeffaflık ve olay kayıtları | 33 |
-| 05 | [Model ve Tedarik Zinciri](kaynaklar/05-model-tedarik-zinciri.md) | Model dosyası riskleri, veri zehirlenmesi, imzalama, bağımlılıklar | 36 |
+| 01 | [Prompt Injection](kaynaklar/01-prompt-injection.md) | Doğrudan/dolaylı injection, akademik literatür, tespit araçları | 27 |
+| 02 | [Jailbreak ve Red Teaming](kaynaklar/02-jailbreak-red-teaming.md) | Saldırı yöntemleri, otomasyon çerçeveleri, metodoloji, saldırı veri setleri | 31 |
+| 03 | [Guardrail ve Savunma](kaynaklar/03-guardrail-savunma.md) | Koruma katmanları, guard modelleri, PII maskeleme, aşırı-red problemi | 31 |
+| 04 | [Değerlendirme ve Standartlar](kaynaklar/04-degerlendirme-standartlar.md) | OWASP, ATLAS, NIST, ölçüt çerçeveleri, şeffaflık ve olay kayıtları | 34 |
+| 05 | [Model ve Tedarik Zinciri](kaynaklar/05-model-tedarik-zinciri.md) | Model dosyası riskleri, veri zehirlenmesi, imzalama, bağımlılıklar | 37 |
 | 06 | [Ajan, Araç ve MCP Güvenliği](kaynaklar/06-agent-mcp-guvenligi.md) | Ölümcül üçlü, tool poisoning, yetki sınırlama, ajan denetimi | 31 |
 | 07 | [RAG ve Uygulama Güvenliği](kaynaklar/07-rag-uygulama-guvenligi.md) | Bilgi tabanı zehirlenmesi, vektör veritabanı, veri sızıntısı, API katmanı | 29 |
 | 08 | [Türkçe Kaynaklar ve Veri Setleri](kaynaklar/08-turkce-kaynaklar-veri-setleri.md) | Türkçeye özgü ölçümler, veri setleri, KVKK, yerel model ve kurumlar | 33 |
 | 09 | [Eğitim, Lab ve CTF](kaynaklar/09-egitim-lab-ctf.md) | Oynanabilir laboratuvarlar, yarışmalar, kurslar, bug bounty | 35 |
-| 10 | [Gerçek Dünya Olayları](kaynaklar/10-gercek-dunya-olaylari.md) | Doğrulanmış olaylar, CVE'ler ve post-mortem analizleri | 18 |
+| 10 | [Gerçek Dünya Olayları](kaynaklar/10-gercek-dunya-olaylari.md) | Doğrulanmış olaylar, CVE'ler ve post-mortem analizleri | 21 |
 
 Her kaynak tek bir bölümde durur. Başka bir bölümü de ilgilendiriyorsa orada `Ayrıca bkz.` satırıyla gösterilir, iki kez sayılmaz.
 
@@ -85,14 +85,14 @@ Bu yüzden 08. bölüm ayrı duruyor: İngilizce için ölçülmüş hiçbir son
 ## Son eklenenler
 
 <!-- son-eklenenler:basla -->
-- `2026-10-06` [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) — [04 · Değerlendirme, Ölçüt ve Standartlar](kaynaklar/04-degerlendirme-standartlar.md)
-- `2026-10-06` [İzKalkan](https://github.com/mecik-arda/izkalkan) — [06 · Ajan, Araç ve MCP Güvenliği](kaynaklar/06-agent-mcp-guvenligi.md)
-- `2026-10-06` [kanaryatara](https://github.com/mecik-arda/kanaryatara) — [07 · RAG ve Uygulama Güvenliği](kaynaklar/07-rag-uygulama-guvenligi.md)
-- `2026-10-06` [kodtara](https://github.com/mecik-arda/kodtara) — [07 · RAG ve Uygulama Güvenliği](kaynaklar/07-rag-uygulama-guvenligi.md)
-- `2026-08-23` [An Empirical Study of Model Context Protocol Applications](https://arxiv.org/abs/2607.25635) — [06 · Ajan, Araç ve MCP Güvenliği](kaynaklar/06-agent-mcp-guvenligi.md)
-- `2026-08-14` [vektortara](https://github.com/mecik-arda/vektortara) — [07 · RAG ve Uygulama Güvenliği](kaynaklar/07-rag-uygulama-guvenligi.md)
-- `2026-08-14` [Zafiyetli MCP Laboratuvarı](https://github.com/V3nG4mxV1p3r/ZAFIYETLI-MCP-LAB) — [09 · Eğitim, Lab ve CTF](kaynaklar/09-egitim-lab-ctf.md)
-- `2026-08-14` [JADEPUFFER — Langflow'dan ENCFORGE ransomware'e](https://www.sysdig.com/blog/jadepuffer-evolves-the-agentic-threat-actor-deploys-ransomware-built-to-destroy-ai-models) — [10 · Gerçek Dünya Olayları](kaynaklar/10-gercek-dunya-olaylari.md)
+- `2026-12-02` [AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents](https://arxiv.org/abs/2606.15057) — [01 · Prompt Injection](kaynaklar/01-prompt-injection.md)
+- `2026-12-02` [INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection in Agentic Systems](https://arxiv.org/abs/2610.20776) — [01 · Prompt Injection](kaynaklar/01-prompt-injection.md)
+- `2026-12-02` [Beyond Instruction Override: Benchmarking Indirect Prompt Injection with Task-Tampering Attacks](https://arxiv.org/abs/2611.07640) — [01 · Prompt Injection](kaynaklar/01-prompt-injection.md)
+- `2026-12-02` [MLCommons Jailbreak Benchmark v1.0](https://arxiv.org/abs/2610.02827) — [02 · Jailbreak ve Red Teaming](kaynaklar/02-jailbreak-red-teaming.md)
+- `2026-12-02` [Measuring Prompt Injection Guards on Legal Contract Review Attacks](https://arxiv.org/abs/2611.08834) — [03 · Guardrail ve Savunma](kaynaklar/03-guardrail-savunma.md)
+- `2026-12-02` [Style Over Substance: Content-Invariant Wrappers Flip LLM Safety-Judge Verdicts](https://arxiv.org/abs/2609.08236) — [04 · Değerlendirme, Ölçüt ve Standartlar](kaynaklar/04-degerlendirme-standartlar.md)
+- `2026-12-02` [FaceHugger — Hugging Face Diffusers'ta trust_remote_code atlatmaları](https://www.zafran.io/resources/facehugger-vulnerabilities-in-hugging-face-diffusers-open-door-to-supply-chain-attacks-on-enterprise-ai) — [05 · Model ve Tedarik Zinciri Güvenliği](kaynaklar/05-model-tedarik-zinciri.md)
+- `2026-12-02` [Gemini CLI — çalışma alanı güveni ve araç izin listesi atlatması (CVE-2026-12537)](https://github.com/advisories/GHSA-wpqr-6v78-jr5g) — [10 · Gerçek Dünya Olayları](kaynaklar/10-gercek-dunya-olaylari.md)
 <!-- son-eklenenler:bitir -->
 
 Tarihler, kaynağın listeye ilk girdiği commit'ten otomatik üretilir (`python3 araclar/readme_sayac.py --yaz`).
