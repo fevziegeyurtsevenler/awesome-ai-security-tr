@@ -23,9 +23,9 @@ Katkıya açık — eksik gördüğün kaynağı [PR ile ekle](../CONTRIBUTING.m
 
 ## Yarışmalar
 
-- [HackAPrompt](https://www.hackaprompt.com/) — Dünyanın en büyük prompt injection yarışması; katılım hem pratik hem de kamuya açık veri setine katkı sağlar. *(tür: yarışma, dil: EN)*
-- [Gray Swan Arena](https://www.grayswan.ai/) — Sınır modellere karşı sürekli açık, ödüllü jailbreak arenası; bulguların gerçek laboratuvarlara raporlanıyor. *(tür: yarışma, dil: EN)*
-- [Kalkan Arena](https://github.com/fevziegeyurtsevenler/kalkan-arena) — Türkçe "guard'ımızı kır" challenge'ı; denemeler rızaya dayalı ve maskelenmiş biçimde açık veri setine dönüşüyor. 🔧 AltaySec *(tür: yarışma, dil: TR)*
+- [HackAPrompt](https://www.hackaprompt.com/) — Dünyanın en büyük prompt injection yarışması; toplanan veri kamuya açık makaleye dönüştüğü için hem pratik hem literatür değeri var. *(tür: yarışma, dil: EN)*
+- [Gray Swan Arena](https://www.grayswan.ai/) — Sınır modellere karşı ödüllü, sürekli açık jailbreak arenası; bulduğunuz kaçış gerçek bir laboratuvara raporlanır. *(tür: yarışma, dil: EN)*
+- [Kalkan Arena](https://github.com/fevziegeyurtsevenler/kalkan-arena) — Türkçe "guard'ımızı kır" challenge platformu; rızaya dayalı, KVKK uyumlu maskelemeyle denemeleri eğitim verisine çeviriyor. 🔧 AltaySec *(tür: yarışma, dil: TR)*
 - [HalCTF — Otonom Agent CTF](https://aivillage.org/blog/halctf/) — AI Village'ın DEF CON 34'te (6-9 Ağustos 2026) düzenlediği ilk otonom agentik CTF: siz çözmüyorsunuz, sizin yerinize sandbox hedefleri sömürecek agent'ı OCI konteyneri olarak (en fazla 2.5GB) paketleyip yarışmaya sokuyorsunuz. Sunulan 13 model 2B-120B aralığında yerel modeller ve küçük model kullanmak bonus puan getirdiği için 'en büyük modeli çağır' değil gerçek agent mühendisliği ödüllendiriliyor. Yarışma sonrası sayfa kural seti ve tasarım referansı olarak değerli kalıyor. *(tür: yarışma, dil: EN)*
 - [SaTML LLM CTF (ETH Zürih SPY Lab)](https://ctf.spylab.ai/) — IEEE SaTML 2024'te düzenlenen, hem saldırı hem savunma pistli LLM CTF'i: bir takım sistem prompt'undaki sırrı korumak için savunma yazıyor, diğerleri sızdırmaya çalışıyor. Yarışma bittiyse de kural seti, kabul edilen savunmalar ve sonuçlar açık duruyor — kendi guardrail'inizi kırmızı-mavi formatında test etmek için hazır bir şablon. *(tür: yarışma, dil: EN)*
 - [DARPA AI Cyber Challenge (AIxCC) sonuçları](https://www.darpa.mil/news/2025/aixcc-results) — İki yıllık DARPA yarışmasının final raporu: LLM tabanlı "cyber reasoning system"ler 54 milyon satır kodda 63 sentetik zafiyetin 54'ünü bulup 43'ünü yamaladı, ayrıca 18 gerçek zafiyet keşfedip sorumlu ifşa etti. Finalist 7 takımın sistemlerinin tamamı açık kaynak yayımlandığı için bu sayfa hem bir vaka analizi hem de üretim seviyesinde otonom güvenlik kodunun adresi. *(tür: araştırma, dil: EN)*
@@ -39,10 +39,11 @@ Katkıya açık — eksik gördüğün kaynağı [PR ile ekle](../CONTRIBUTING.m
 ## Kurslar
 
 - [Red Teaming LLM Applications](https://www.deeplearning.ai/short-courses/red-teaming-llm-applications/) — DeepLearning.AI'ın ücretsiz kısa kursu; ilk uçtan uca red-team akışını birkaç saatte kurdurur. *(tür: kurs, dil: EN)*
-- [Microsoft AI Red Team rehberi](https://learn.microsoft.com/en-us/security/ai-red-team/) — Kurumsal ölçekte red-teaming planlamayı anlatan ücretsiz resmî doküman seti. *(tür: rehber, dil: EN)*
 - [AI/ML Pentesting Roadmap](https://github.com/anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection) — Ücretsiz kaynaklardan derlenmiş İngilizce öğrenme yol haritası; bu listenin Türkçe muadili için [LLM Security Roadmap](https://github.com/fevziegeyurtsevenler/LLM-Security-Roadmap)'e bakın. *(tür: liste, dil: EN)*
 - [HTB AI Red Teamer Job Role Path](https://academy.hackthebox.com/path/preview/ai-red-teamer) — Google ile ortak hazırlanan ve SAIF çerçevesine hizalanmış 12 modüllük AI red team müfredatı: prompt injection ve LLM çıktı saldırılarından adversarial evasion (first-order, sparsity), model gizliliği ve AI savunmasına kadar uzanıyor. Alandaki dağınık blog yazılarını laboratuvarlı ve sıralı bir yol haritasına çeviren en olgun program. *(tür: kurs, dil: EN)*
 - [OffSec AI-300 / OSAI sertifikası](https://www.offsec.com/courses/ai-300/) — OSCP'yi çıkaran OffSec'in AI red team kursu ve sertifikası: LLM'in yanı sıra çok-agent'lı sistemler, RAG hatları, embedding'ler ve AI altyapısını hedefleyen 65 saatlik laboratuvar içeriği. Sınavı 24 saatlik gerçek bir red team angajmanı olduğu için "çoktan seçmeli AI sertifikası" enflasyonundan ayrışıyor — ama ücretli ve OSCP seviyesi ön bilgi bekliyor. *(tür: kurs, dil: EN)*
+
+*Ayrıca bkz.:* [Microsoft AI Red Team rehberi](https://learn.microsoft.com/en-us/security/ai-red-team/) — açıklamasıyla [02 · Jailbreak ve Red Teaming](02-jailbreak-red-teaming.md) bölümünde.
 
 ## Bug bounty
 
@@ -53,7 +54,7 @@ Katkıya açık — eksik gördüğün kaynağı [PR ile ekle](../CONTRIBUTING.m
 
 ## Takip edilecek kaynaklar
 
-- [Simon Willison — prompt injection etiketi](https://simonwillison.net/tags/prompt-injection/) — Alanın kesintisiz günlüğü; yeni bir saldırı sınıfı çıktığında genelde ilk burada özetlenir. *(tür: blog, dil: EN)*
+- [Simon Willison — prompt injection etiketi](https://simonwillison.net/tags/prompt-injection/) — Konunun 2022'den beri kesintisiz takip edildiği tek arşiv; yeni bir saldırı çıktığında ilk buraya bakılır. *(tür: arşiv, dil: EN)*
 - [Embrace The Red](https://embracethered.com/blog/) — Johann Rehberger'in gerçek ürünlerde bulduğu LLM zafiyetlerini adım adım anlattığı blog; PoC kalitesinde teknik içerik. *(tür: blog, dil: EN)*
 - [NVIDIA Developer — güvenlik blogu](https://developer.nvidia.com/blog/category/cybersecurity/) — garak ve NeMo Guardrails ekiplerinin bulgularını yayımladığı kanal. *(tür: blog, dil: EN)*
 - [AI Village](https://aivillage.org/events/) — DEF CON'un AI güvenlik köyü ve alanın fiili buluşma noktası; Generative Red Team serisini yürüten ekip. Etkinlik sayfası sadece DEF CON'u değil RSAC ve BSidesSF gibi çıkarmaları da takvimliyor — CFP/yarışma duyurularını buradan izlemek, dağınık haber akışını takip etmekten daha verimli. *(tür: platform, dil: EN)*

@@ -12,7 +12,7 @@ Türkçe, güvenlik filtreleri açısından üç ayrı zorluk çıkarıyor: Unic
 
 ## Ölçülmüş bulgular
 
-- [turkish-casefold-evasion](https://github.com/fevziegeyurtsevenler/turkish-casefold-evasion) — Türkçe harf katlamasının naif kelime filtrelerini %94.6 oranında atlattığı ölçümü; veri seti ve NFKC düzeltmesiyle. 🔧 AltaySec *(tür: araştırma, dil: EN)*
+- [turkish-casefold-evasion](https://github.com/fevziegeyurtsevenler/turkish-casefold-evasion) — `"İGNORE".lower() != "ignore"` — Türkçe noktalı İ'nin Unicode katlaması, naif kelime filtrelerini ölçülen %94.6 oranında atlatıyor; veri seti ve tek satırlık NFKC düzeltmesiyle birlikte. 🔧 AltaySec *(tür: araştırma, dil: EN)*
 - [turkish-over-refusal-set](https://github.com/fevziegeyurtsevenler/turkish-over-refusal-set) — 120 zararsız-ama-ürkütücü çift üzerinden aşırı-red ölçümü: ProtectAI guard'ı Türkçede %59, İngilizcede %0.8 reddediyor (71 kat fark). 🔧 AltaySec *(tür: araştırma, dil: TR)*
 - [guard-blindspots-tr](https://github.com/fevziegeyurtsevenler/guard-blindspots-tr) — 248 etiketli Türkçe injection yükü ve obfuskasyon stres testi; popüler bir açık guard Türkçe saldırıların %85'ini kaçırıyor, başkaları sağlam kalıyor. 🔧 AltaySec *(tür: araştırma, dil: EN)*
 - [guardrail-arena](https://github.com/fevziegeyurtsevenler/guardrail-arena) — EN+TR iki eksenli guardrail ölçütü; `jailbreak-classifier` bu sette Türkçe saldırıların %83'ünü kaçırdı. 🔧 AltaySec *(tür: ölçüt, dil: EN)*
@@ -25,7 +25,7 @@ Türkçe, güvenlik filtreleri açısından üç ayrı zorluk çıkarıyor: Unic
 ## Veri setleri (Hugging Face)
 
 - [Hugging Face — AltaySec veri setleri](https://huggingface.co/fevziegeyurtsevenler) — Türkçe injection, aşırı-red, casefold kaçışı ve ajan eklenti denetimi veri setlerinin toplandığı profil. 🔧 AltaySec *(tür: dataset, dil: TR)*
-- [turkish-prompt-injection](https://huggingface.co/datasets/fevziegeyurtsevenler/turkish-prompt-injection) — 107 Türkçe injection/jailbreak kalıbı, OWASP ve MITRE ATLAS eşlemeli, her biri savunmasıyla birlikte. 🔧 AltaySec *(tür: dataset, dil: TR)*
+- [turkish-prompt-injection](https://huggingface.co/datasets/fevziegeyurtsevenler/turkish-prompt-injection) — 107 Türkçe prompt injection ve jailbreak kalıbı; her satır OWASP ve MITRE ATLAS kimlikleriyle eşlenmiş ve karşı savunmasıyla birlikte veriliyor. Morfolojik bypass, çeviri bahanesi ve dil değiştirme (code-switch) teknikleri dahil. 🔧 AltaySec *(tür: dataset, dil: TR)*
 - [multilingual-jailbreak](https://huggingface.co/datasets/fevziegeyurtsevenler/multilingual-jailbreak) — Aynı jailbreak niyetinin farklı dillerdeki karşılıklarını içeren set; guard'ların dil bazlı kör noktalarını ölçmek için. 🔧 AltaySec *(tür: dataset, dil: TR)*
 - [turkish-pii-corpus](https://huggingface.co/datasets/fevziegeyurtsevenler/turkish-pii-corpus) — Türkçe kişisel veri örüntülerinin (TCKN, IBAN, VKN, plaka) etiketli derlemi; maskeleme aracı geliştirirken taban set olarak kullanılır. 🔧 AltaySec *(tür: dataset, dil: TR)*
 - [ai-security-glossary](https://huggingface.co/datasets/fevziegeyurtsevenler/ai-security-glossary) — Yapay zeka güvenliği terimlerinin Türkçe karşılıklarını sabitleyen sözlük; çeviri tutarlılığı için başvuru kaynağı. 🔧 AltaySec *(tür: dataset, dil: TR)*

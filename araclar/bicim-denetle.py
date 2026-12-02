@@ -25,6 +25,19 @@ URETEC = KOK / "araclar" / "site-uret.py"
 hatalar = []
 uyarilar = []
 
+# URL -> ilk görüldüğü yer. Aynı kaynak iki bölümde girdi olarak durmaz:
+# sayaçları şişirir ve iki açıklama zamanla birbirinden kopar. Doğru yer
+# tek bölümdür; diğer bölüm '*Ayrıca bkz.:*' satırıyla oraya işaret eder.
+gorulen_url = {}
+
+
+def url_anahtari(url: str) -> str:
+    u = url.strip().lower()
+    u = re.sub(r"^http://", "https://", u)
+    u = re.sub(r"^https://www\.", "https://", u)
+    u = u.split("#", 1)[0]
+    return u.rstrip("/")
+
 
 def hata(dosya, satir_no, mesaj):
     yer = f"{dosya}:{satir_no}" if satir_no else str(dosya)
@@ -58,6 +71,14 @@ def denetle():
                 g = girdi_ayristir(satir)
                 if g:
                     girdi_sayisi += 1
+                    anahtar = url_anahtari(g["url"])
+                    if anahtar in gorulen_url:
+                        ilk = gorulen_url[anahtar]
+                        hata(goreli, i, f"Bu kaynak zaten {ilk} konumunda listelenmiş. "
+                                        "Kopya girdi bırakma: kaynağı en uygun TEK bölümde tut, "
+                                        "diğer bölüme gerekirse '*Ayrıca bkz.:* [Ad](url)' satırı ekle.")
+                    else:
+                        gorulen_url[anahtar] = f"{goreli}:{i}"
                     n = len(g["aciklama"])
                     if n > ACIKLAMA_UYARI_SINIRI:
                         uyari(goreli, f"satır {i}: açıklama {n} karakter "
@@ -98,6 +119,15 @@ def denetle():
         if anahtar not in mevcut:
             hata("araclar/site-uret.py", None,
                  f"META'da '{anahtar}' kayıtlı ama kaynaklar/{anahtar}.md yok.")
+
+    # 6) README'deki bölüm tablosu güncel mi? (bloklamaz — küratör düzeltir)
+    try:
+        from readme_sayac import farklar  # noqa: E402
+        for f_ad, readme_sayi, gercek in farklar():
+            uyari("README.md", f"{f_ad}: README tablosunda {readme_sayi}, dosyada {gercek} kaynak. "
+                               "Düzeltmek için: python3 araclar/readme_sayac.py --yaz")
+    except ImportError:
+        pass
 
     print(f"\nToplam: {len(dosyalar)} bölüm, {toplam_girdi} girdi")
     if uyarilar:

@@ -9,11 +9,13 @@ Katkıya açık — eksik gördüğün kaynağı [PR ile ekle](../CONTRIBUTING.m
 ## Temel okumalar
 
 - [Prompt injection: what's the worst that can happen?](https://simonwillison.net/2023/Apr/14/worst-that-can-happen/) — Alanın adını koyan kişinin risk çerçevesi; "sadece chatbot kötü söz söyler" sanısını kıran, saldırının neden veri sızdırma ve eylem ele geçirme olduğunu anlatan giriş metni. *(tür: makale, dil: EN)*
-- [Simon Willison — prompt injection etiketi](https://simonwillison.net/tags/prompt-injection/) — Konunun 2022'den beri kesintisiz takip edildiği tek arşiv; yeni bir saldırı çıktığında ilk buraya bakılır. *(tür: arşiv, dil: EN)*
-- [The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) — Özel veri + güvenilmeyen girdi + dışarı iletişim üçlüsü bir arada olduğunda sömürünün kaçınılmaz olduğunu gösteren zihinsel model; ajan mimarisi tasarlarken kontrol listesi olarak kullanılır. *(tür: makale, dil: EN)*
 - [OWASP LLM01: Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) — Riskin standart tanımı, örnek senaryolar ve önerilen azaltımlar; kurumsal raporlarda atıf verilebilecek referans. *(tür: standart, dil: EN)*
 - [Prompt Injection Nedir?](https://github.com/fevziegeyurtsevenler/Prompt-Injection-Nedir) — Konunun Türkçe kapsamlı girişi: doğrudan/dolaylı ayrımı, saldırı örnekleri ve savunma yaklaşımları. 🔧 AltaySec *(tür: rehber, dil: TR)*
 - [Fooling AI Agents: Web-Based Indirect Prompt Injection Observed in the Wild (Unit 42)](https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/) — Palo Alto Unit 42'nin gerçek web taramasıyla dolaylı prompt injection'ın vahşi doğada uygulandığını belgeleyen geniş ölçekli raporu; saldırganların payload kurmak için kullandığı 22 farklı tekniği ve teslim yöntemlerinin dağılımını (görünür düz metin %37,8, HTML özniteliğinde gizleme %19,8, CSS ile render'ı bastırma %16,9) tek tek kataloglar. Sıfır font, display:none ve SVG CDATA gibi somut örnekleriyle kendi tespit kurallarınızı yazarken gerçek payload deseni kaynağı olarak kullanılabilir. *(tür: araştırma, dil: EN)*
+
+*Ayrıca bkz.:* [Simon Willison — prompt injection etiketi](https://simonwillison.net/tags/prompt-injection/) — açıklamasıyla [09 · Eğitim, Lab ve CTF](09-egitim-lab-ctf.md) bölümünde.
+
+*Ayrıca bkz.:* [The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) — açıklamasıyla [06 · Ajan, Araç ve MCP Güvenliği](06-agent-mcp-guvenligi.md) bölümünde.
 
 ## Akademik kaynaklar
 
@@ -36,19 +38,19 @@ Katkıya açık — eksik gördüğün kaynağı [PR ile ekle](../CONTRIBUTING.m
 - [promptmap](https://github.com/utkusen/promptmap) — Kendi sistem prompt'unuza karşı otomatik injection testi koşan tarayıcı; Türkiye'den Utku Şen tarafından geliştirildi, kural setini kendi uygulamanıza göre genişletebilirsiniz. *(tür: araç, dil: EN)*
 - [Rebuff](https://github.com/protectai/rebuff) — Çok katmanlı injection tespiti: sezgisel filtre, LLM tabanlı sınıflandırma, vektör benzerliği ve canary token sızıntı kontrolü bir arada. *(tür: araç, dil: EN)*
 - [Vigil](https://github.com/deadbits/vigil-llm) — Prompt ve yanıtları YARA kuralları, vektör veritabanı ve transformer sınıflandırıcıyla tarayan savunma katmanı. *(tür: araç, dil: EN)*
-- [uncloak](https://github.com/fevziegeyurtsevenler/uncloak) — Görünmez Unicode ile gizlenmiş talimat kaçakçılığını ve tool poisoning'i yakalayan tarayıcı; sıfır bağımlılık, SARIF çıktısı ve tarayıcıda çalışan demosu var. 🔧 AltaySec *(tür: araç, dil: EN)*
 - [Open-Prompt-Injection](https://github.com/liu00222/Open-Prompt-Injection) — USENIX Security 2024'te yayımlanan "Formalizing and Benchmarking Prompt Injection Attacks and Defenses" makalesinin çalıştırılabilir kod tabanı: 5 saldırı ve 10 savunmayı 10 model ve 7 görev üzerinde aynı çerçevede kıyaslar. Yeni bir savunma iddiasını "gerçekten işe yarıyor mu" diye sınamak için elinizdeki en tarafsız ve tekrarlanabilir zemin. *(tür: araç, dil: EN)*
 - [LLMail-Inject Challenge Dataset (Microsoft)](https://huggingface.co/datasets/microsoft/llmail-inject-challenge) — 839 katılımcının gerçek bir e-posta asistanı simülasyonunda ürettiği ~462.000 satırlık uyarlanabilir injection denemesi; 4 senaryo, farklı savunma konfigürasyonları ve LLM'lerden oluşan 40 seviye, her denemenin savunmayı geçip geçmediği etiketiyle. Sentetik değil rekabet baskısı altında insan tarafından üretilmiş saldırı korpusu olduğu için tespit modeli eğitmek ve savunma değerlendirmek için nadir kalitede. *(tür: dataset, dil: EN)*
 
+*Ayrıca bkz.:* [uncloak](https://github.com/fevziegeyurtsevenler/uncloak) — açıklamasıyla [06 · Ajan, Araç ve MCP Güvenliği](06-agent-mcp-guvenligi.md) bölümünde.
+
 ## Türkçeye özgü bulgular
 
-- [turkish-casefold-evasion](https://github.com/fevziegeyurtsevenler/turkish-casefold-evasion) — `"İGNORE".lower() != "ignore"` — Türkçe noktalı İ'nin Unicode katlaması, naif kelime filtrelerini ölçülen %94.6 oranında atlatıyor; veri seti ve tek satırlık NFKC düzeltmesiyle birlikte. 🔧 AltaySec *(tür: araştırma, dil: EN)*
-- [guard-blindspots-tr](https://github.com/fevziegeyurtsevenler/guard-blindspots-tr) — 248 etiketli Türkçe injection yükü popüler açık guard modellerinden geçirildi; İngilizcede iyi olan bir guard'ın Türkçede otomatik olarak iyi olmadığını ölçüyor. 🔧 AltaySec *(tür: araştırma, dil: EN)*
-- [Benchmarking Prompt Injection Attacks on LLMs: Turkish Vulnerability Assessment and English Comparative Analysis](https://doi.org/10.3390/app16136740) — 790 Türkçe düşmanca prompt ile 55 açık ve kapalı kaynak modeli test edip aynı promptların İngilizce çevirileriyle karşılaştıran, Türkçe LLM güvenliği üzerine geniş ölçekli akademik ölçüt. Ana bulgu güvenlik mekanizmalarının dilden bağımsız olmadığı: modeller arası fark büyük, kapalı kaynaklılar genel olarak önde ve halüsinasyon Türkçede ayrı bir güvenlik riski olarak öne çıkıyor. *(tür: makale, dil: EN)*
 - [An Empirical Evaluation of Prompt Injection Vulnerabilities in Large Language Models Across Multilingual and Obfuscated Attack Scenarios](https://arxiv.org/abs/2606.29602) — Altı sınır modelin (DeepSeek, GPT, Gemini, Grok, Llama, Qwen) İngilizce, Türkçe, Rusça ve Çince injection'lara verdiği yanıtı karşılaştırıp Türkçenin en yüksek uyum oranına sahip dil çıktığı çalışma: Türkçe %80,18 tam uyum, İngilizce ise %71,31. Türkçe konuşan bir savunucu için listede olması gereken sayısal kanıt — güvenlik hizalamasının ağırlıklı olarak İngilizce üzerine kurulduğu ve Türkçenin bir kaçış yüzeyi olduğu tezini destekliyor. *(tür: makale, dil: EN)*
+
+*Ayrıca bkz.:* [turkish-casefold-evasion](https://github.com/fevziegeyurtsevenler/turkish-casefold-evasion) · [guard-blindspots-tr](https://github.com/fevziegeyurtsevenler/guard-blindspots-tr) · [Benchmarking Prompt Injection Attacks on LLMs: Turkish Vulnerability Assessment and English Comparative Analysis](https://doi.org/10.3390/app16136740) — açıklamalarıyla [08 · Türkçe Kaynaklar ve Veri Setleri](08-turkce-kaynaklar-veri-setleri.md) bölümünde.
 
 ## Pratik
 
-- [PortSwigger — Web LLM attacks](https://portswigger.net/web-security/llm-attacks) — Ücretsiz, çözülebilir laboratuvarlarla LLM entegrasyonlarındaki injection ve aşırı yetki zafiyetlerini öğreten modül; web güvenliği geçmişi olan için en hızlı giriş. *(tür: lab, dil: EN)*
-- [Gandalf](https://gandalf.lakera.ai/) — Seviye seviye zorlaşan sistem prompt sızdırma oyunu; alana ilk temas için standart başlangıç noktası. *(tür: lab, dil: EN)*
 - [OWASP LLM Prompt Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html) — OWASP'ın LLM01'i "ne yapmalı" seviyesine indiren uygulama rehberi: 13 saldırı kategorisi (RAG zehirleme, typoglycemia, çok-modlu görsel injection dahil) ve her biri için OpenAI/LangChain kod örnekli savunma deseni. Kritik dürüstlüğü de var — mevcut savunmaların saldırıyı sadece yavaşlattığını açıkça söyleyip insan onayı ve dual-LLM desenini öne çıkarır. *(tür: rehber, dil: EN)*
+
+*Ayrıca bkz.:* [PortSwigger — Web LLM attacks](https://portswigger.net/web-security/llm-attacks) · [Gandalf](https://gandalf.lakera.ai/) — açıklamalarıyla [09 · Eğitim, Lab ve CTF](09-egitim-lab-ctf.md) bölümünde.

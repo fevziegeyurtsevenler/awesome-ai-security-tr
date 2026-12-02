@@ -11,7 +11,9 @@ Kullanım:  python3 araclar/site-uret.py
 import html
 import json
 import pathlib
+import datetime
 import re
+import subprocess
 import sys
 
 import markdown
@@ -26,7 +28,27 @@ CIKTI = KOK / "site"
 TABAN_URL = "https://fevziegeyurtsevenler.github.io/awesome-ai-security-tr"
 REPO_URL = "https://github.com/fevziegeyurtsevenler/awesome-ai-security-tr"
 YAZAR = "Fevzi Ege Yurtsevenler"
-SON_GUNCELLEME = "2026-08-03"
+
+
+def _son_guncelleme() -> str:
+    """Kaynak listesine dokunan son commit'in tarihi (YYYY-AA-GG).
+
+    Elle tutulan tarih aylarca eskiyor ve sitede/sitemap'te "son güncelleme"
+    yanlış görünüyordu. CI shallow checkout ile koşar; o durumda yol filtresi
+    boş dönebilir, bu yüzden HEAD tarihine, o da yoksa bugüne düşülür.
+    """
+    for args in (["git", "log", "-1", "--format=%cs", "--", "kaynaklar", "README.md"],
+                 ["git", "log", "-1", "--format=%cs"]):
+        try:
+            cikti = subprocess.run(args, cwd=KOK, capture_output=True, text=True, timeout=10).stdout.strip()
+        except (OSError, subprocess.SubprocessError):
+            cikti = ""
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", cikti):
+            return cikti
+    return datetime.date.today().isoformat()
+
+
+SON_GUNCELLEME = _son_guncelleme()
 
 # İlk yayın tarihleri (datePublished). Kaynak: her bölüm dosyasının repodaki
 # ilk commit tarihi (git log --diff-filter=A --date=short). CI shallow
@@ -822,7 +844,11 @@ def uret():
                      + (f'<span class="adet">{len(k["girdiler"])} kaynak</span>' if k["girdiler"] else "")
                      + "</h2>"]
             if k["nesir"]:
-                parca.append(markdown.markdown(k["nesir"], extensions=["tables"]))
+                nesir_html = markdown.markdown(k["nesir"], extensions=["tables"])
+                # "Ayrıca bkz." satırları GitHub için NN-bolum.md'ye işaret eder;
+                # sitede karşılığı aynı dizindeki NN-bolum.html sayfası.
+                nesir_html = re.sub(r'href="(\d{2}-[a-z0-9-]+)\.md(#[^"]*)?"', r'href="\1.html\2"', nesir_html)
+                parca.append(nesir_html)
             if k["girdiler"]:
                 parca.append('<ul class="girdiler">' + "".join(girdi_html(g, "../") for g in k["girdiler"]) + "</ul>")
             kisimlar_html.append("\n".join(parca))
@@ -944,6 +970,13 @@ def uret():
     (CIKTI / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {TABAN_URL}/sitemap.xml\n", encoding="utf-8")
     (CIKTI / ".nojekyll").write_text("", encoding="utf-8")
+
+    # --- README rozeti (shields.io endpoint) ---
+    # README'deki toplam kaynak rozeti bu dosyayı okur; sayı her yayında
+    # kendiliğinden güncellenir, katkıcının README'ye dokunması gerekmez.
+    (CIKTI / "rozet.json").write_text(json.dumps(
+        {"schemaVersion": 1, "label": "kaynak", "message": str(toplam), "color": "8b5cf6"},
+        ensure_ascii=False), encoding="utf-8")
 
     print(f"site üretildi: {len(bolumler)} bölüm, {toplam} kaynak, "
           f"{len(yollar_x)} sayfa, {len(indeks)} arama kaydı, llms.txt + llms-full.txt")
