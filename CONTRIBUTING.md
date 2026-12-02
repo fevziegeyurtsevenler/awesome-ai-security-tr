@@ -63,6 +63,17 @@ CI aynı URL'nin ikinci kez girdi olarak eklenmesini bloklar. Eklemeden önce [a
 
 Kendi yazdığın aracı, makaleyi ya da çalıştığın kurumun kaynağını eklemek yasak değil. Ama PR açıklamasında bunu **açıkça belirt**. Kendi aracını eklerken çıta biraz daha yüksek: aracın ne yaptığını ve sınırlarını dürüstçe anlatan bir README, en az bir gerçek kullanım örneği ve listedeki benzer araçlardan ne farkı olduğu. Aynı anda onlarca listeye gönderilen toplu tanıtım PR'ları kapatılır.
 
+### Araç girdileri için kullanım kanıtı
+
+Yeni yayımlanmış bir araç, ne kadar iyi tasarlanmış olursa olsun, okuyucuya henüz "başkası bunu kullandı" bilgisini veremez. Bu yüzden `tür: araç` girdilerinde aşağıdakilerden **en az biri** aranır, PR açıklamasında bağlantısıyla gösterilir:
+
+- Aracın yazarı dışındaki bir projede kullanılıyor (ör. başka bir reponun CI'ında koşuyor)
+- Bağımsız bir yazıda, konuşmada ya da makalede anılmış
+- Gerçek bir sistemde bulgu üretmiş ve bu kamuya açık (advisory, issue, rapor)
+- Toplulukta kendiliğinden görünür bir benimsenme var (yıldız, fork, dış katkıcı)
+
+Bu çıta henüz karşılanmıyorsa PR açık kalabilir; kanıt oluşunca haber vermen yeterli.
+
 ### AltaySec kaynakları işaretlenir
 
 Bu listeyi yürüten ekibin ürettiği kaynaklar `🔧 AltaySec` rozetiyle gösterilir. Kendi araçlarımızı listelemek meşru; gizlemek değil. Rozet olmadan eklenen AltaySec kaynağı PR'da düzeltilir.
