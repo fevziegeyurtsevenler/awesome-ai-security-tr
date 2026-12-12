@@ -682,19 +682,6 @@ def uret():
         for a, p, u, t in YOLLAR
     )
 
-    OLCUMLER = [
-        ("%94,6", "Türkçe büyük İ küçültüldüğünde naif kelime filtreleri atlatılıyor.",
-         "turkish-casefold-evasion", "https://github.com/fevziegeyurtsevenler/turkish-casefold-evasion"),
-        ("%59", "Bir guard modeli zararsız Türkçe istekleri reddediyor — aynı setin İngilizcesinde bu oran %0,8.",
-         "turkish-over-refusal-set", "https://github.com/fevziegeyurtsevenler/turkish-over-refusal-set"),
-        ("%83", "Popüler bir jailbreak sınıflandırıcısı Türkçe saldırıları kaçırıyor.",
-         "guardrail-arena", "https://github.com/fevziegeyurtsevenler/guardrail-arena"),
-    ]
-    olcumler = "\n".join(
-        f'<div class="olcum"><div class="rakam">{r}</div><p class="ne">{html.escape(n)}</p>'
-        f'<p class="kaynak"><a href="{u}" rel="noopener">{html.escape(k)} ↗</a></p></div>'
-        for r, n, k, u in OLCUMLER
-    )
 
     # --- sıkça sorulan sorular ---
     # Her cevap sayfada zaten yazan bilgiden türetilir; kaynak sayısı ve bölüm
@@ -735,7 +722,7 @@ def uret():
     <span class="esitsiz can can-4">≠</span>
     <span class="kod can can-5">"ignore"</span>
   </div>
-  <p class="can can-6"><span class="kanit-sonuc">filtre atlandı · %94,6</span></p>
+  <p class="can can-6"><span class="kanit-sonuc">filtre atlandı</span></p>
   <h1 class="can can-2">Yapay zeka güvenliği kaynakları</h1>
   <p class="tez-alt can can-3">Türkçe noktalı İ küçültüldüğünde İngilizce <code>ignore</code> ile eşleşmiyor;
      kelime listesine dayanan filtre saldırıyı göremiyor. <b>İngilizce için ölçülmüş hiçbir güvenlik sonucu
@@ -760,12 +747,6 @@ def uret():
   <ul class="dizin">{dizin}</ul>
 </div></section>
 
-<section class="blok"><div class="kabuk">
-  <h2 class="blok-basi">Ölçülmüş bulgular</h2>
-  <div class="olcumler">{olcumler}</div>
-  <p class="not">Bunlar tahmin değil; her biri açık veri seti ve tekrar üretilebilir yöntemle
-     birlikte yayımlandı. Bir guardrail'in İngilizcede iyi olması, Türkçede iyi olduğu anlamına gelmiyor.</p>
-</div></section>
 
 <section class="blok" id="katki"><div class="kabuk">
   <h2 class="blok-basi">Katkı</h2>

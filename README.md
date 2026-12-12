@@ -70,15 +70,9 @@ Her kaynak tek bir bölümde durur. Başka bir bölümü de ilgilendiriyorsa ora
 
 ## Neden Türkçe için ayrı bir liste?
 
-Bir guardrail'in İngilizcede iyi olması Türkçede de iyi olduğu anlamına gelmiyor. Aşağıdakiler tahmin değil, açık veri setleriyle birlikte yayımlanmış ölçümler:
+Bir guardrail'in İngilizcede iyi olması Türkçede de iyi olduğu anlamına gelmiyor. Bu yüzden Türkçe için ayrı bir ölçüm gerekir.
 
-| Bulgu | Ölçüm | Kaynak |
-|---|---|---|
-| Türkçe harf katlaması (`"İGNORE".lower() != "ignore"`) naif filtreleri atlatıyor | **%94.6** bypass | [turkish-casefold-evasion](https://github.com/fevziegeyurtsevenler/turkish-casefold-evasion) |
-| Bir guard modeli zararsız Türkçe istekleri reddediyor (aynı setin İngilizcesinde %0.8) | **%59** aşırı-red | [turkish-over-refusal-set](https://github.com/fevziegeyurtsevenler/turkish-over-refusal-set) |
-| Popüler bir jailbreak sınıflandırıcısı Türkçe saldırıları kaçırıyor | **%83** kaçırma | [guardrail-arena](https://github.com/fevziegeyurtsevenler/guardrail-arena) |
-
-Bu üç ölçüm bu listeyi yürüten ekibin kendi çalışmaları (🔧 AltaySec). Bağımsız, hakemli bir karşılaştırma için: [Benchmarking Prompt Injection Attacks on LLMs: Turkish Vulnerability Assessment](https://doi.org/10.3390/app16136740) — 790 Türkçe istem, 55 model.
+Bağımsız, hakemli bir karşılaştırma için: [Benchmarking Prompt Injection Attacks on LLMs: Turkish Vulnerability Assessment](https://doi.org/10.3390/app16136740) — 790 Türkçe istem, 55 model.
 
 Bu yüzden 08. bölüm ayrı duruyor: İngilizce için ölçülmüş hiçbir sonuç buraya doğrudan taşınmıyor.
 
