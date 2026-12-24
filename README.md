@@ -64,7 +64,7 @@ Türkçe yapay zeka güvenliği için **kaynak dizini**. İngilizce awesome-list
 | 07 | [RAG ve Uygulama Güvenliği](kaynaklar/07-rag-uygulama-guvenligi.md) | Bilgi tabanı zehirlenmesi, vektör veritabanı, veri sızıntısı, API katmanı | 29 |
 | 08 | [Türkçe Kaynaklar ve Veri Setleri](kaynaklar/08-turkce-kaynaklar-veri-setleri.md) | Türkçeye özgü ölçümler, veri setleri, KVKK, yerel model ve kurumlar | 33 |
 | 09 | [Eğitim, Lab ve CTF](kaynaklar/09-egitim-lab-ctf.md) | Oynanabilir laboratuvarlar, yarışmalar, kurslar, bug bounty | 35 |
-| 10 | [Gerçek Dünya Olayları](kaynaklar/10-gercek-dunya-olaylari.md) | Doğrulanmış olaylar, CVE'ler ve post-mortem analizleri | 21 |
+| 10 | [Gerçek Dünya Olayları](kaynaklar/10-gercek-dunya-olaylari.md) | Doğrulanmış olaylar, CVE'ler ve post-mortem analizleri | 22 |
 
 Her kaynak tek bir bölümde durur. Başka bir bölümü de ilgilendiriyorsa orada `Ayrıca bkz.` satırıyla gösterilir, iki kez sayılmaz.
 
@@ -79,6 +79,7 @@ Bu yüzden 08. bölüm ayrı duruyor: İngilizce için ölçülmüş hiçbir son
 ## Son eklenenler
 
 <!-- son-eklenenler:basla -->
+- `2026-12-24` [s1ngularity: kurbanın kendi AI ajanlarını kullanan npm saldırısı](https://github.com/salemalem/s1ngularity-analysis/blob/main/README.tr.md) — [10 · Gerçek Dünya Olayları](kaynaklar/10-gercek-dunya-olaylari.md)
 - `2026-12-02` [AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents](https://arxiv.org/abs/2606.15057) — [01 · Prompt Injection](kaynaklar/01-prompt-injection.md)
 - `2026-12-02` [INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection in Agentic Systems](https://arxiv.org/abs/2610.20776) — [01 · Prompt Injection](kaynaklar/01-prompt-injection.md)
 - `2026-12-02` [Beyond Instruction Override: Benchmarking Indirect Prompt Injection with Task-Tampering Attacks](https://arxiv.org/abs/2611.07640) — [01 · Prompt Injection](kaynaklar/01-prompt-injection.md)
@@ -86,7 +87,6 @@ Bu yüzden 08. bölüm ayrı duruyor: İngilizce için ölçülmüş hiçbir son
 - `2026-12-02` [Measuring Prompt Injection Guards on Legal Contract Review Attacks](https://arxiv.org/abs/2611.08834) — [03 · Guardrail ve Savunma](kaynaklar/03-guardrail-savunma.md)
 - `2026-12-02` [Style Over Substance: Content-Invariant Wrappers Flip LLM Safety-Judge Verdicts](https://arxiv.org/abs/2609.08236) — [04 · Değerlendirme, Ölçüt ve Standartlar](kaynaklar/04-degerlendirme-standartlar.md)
 - `2026-12-02` [FaceHugger — Hugging Face Diffusers'ta trust_remote_code atlatmaları](https://www.zafran.io/resources/facehugger-vulnerabilities-in-hugging-face-diffusers-open-door-to-supply-chain-attacks-on-enterprise-ai) — [05 · Model ve Tedarik Zinciri Güvenliği](kaynaklar/05-model-tedarik-zinciri.md)
-- `2026-12-02` [Gemini CLI — çalışma alanı güveni ve araç izin listesi atlatması (CVE-2026-12537)](https://github.com/advisories/GHSA-wpqr-6v78-jr5g) — [10 · Gerçek Dünya Olayları](kaynaklar/10-gercek-dunya-olaylari.md)
 <!-- son-eklenenler:bitir -->
 
 Tarihler, kaynağın listeye ilk girdiği commit'ten otomatik üretilir (`python3 araclar/readme_sayac.py --yaz`).
