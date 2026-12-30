@@ -31,7 +31,7 @@ Fark şu: iyi açıklama okuyucunun **tıklayıp tıklamayacağına karar vermes
 
 ### Kaynağı okumuş ol
 
-Eklediğin her kaynağı açıp inceledin mi? Bu listenin tek gerçek değeri bu. Bir dil modeline liste doldurtmak, listeyi diğer yüz listeden ayırt edilemez hâle getirir — ve bu repo tam da o listelerden farklı olmak için var.
+Eklediğin her kaynağı aç ve incele. Yazarken yapay zeka araçlarından yardım alabilirsin, ama açıklamadaki her sayıyı ve iddiayı kaynaktan kendin doğrula. Kaynağa bakılmadan üretilmiş girdiler kabul edilmez.
 
 ### Açıklama kısa olsun — bu bir dizin
 
@@ -83,7 +83,7 @@ Bu listeyi yürüten ekibin ürettiği kaynaklar `🔧 AltaySec` rozetiyle göst
 - Genel "yapay zekaya giriş" içerikleri — bu bir **güvenlik** listesi
 - Ödeme duvarı arkasındaki içerik (erişilebilir bir özeti yoksa)
 - Kendi iddiasını doğrulamayan tanıtım yazıları
-- Bir insanın okumadığı, toplu üretilmiş girdiler
+- Kaynağına bakılmadan toplu üretilmiş girdiler
 
 ## 3. Bölümler
 

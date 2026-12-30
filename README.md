@@ -2,18 +2,18 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="varlik/afis-koyu.svg">
     <source media="(prefers-color-scheme: light)" srcset="varlik/afis-acik.svg">
-    <img src="varlik/afis-koyu.svg" alt="Yapay Zeka Güvenliği Kaynakları — Türkçe açıklamalı, küratörlü, CI ile doğrulanan liste" width="100%">
+    <img src="varlik/afis-koyu.svg" alt="Yapay Zeka Güvenliği Kaynakları — Türkçe açıklamalı, küratörlü, CI ile denetlenen liste" width="100%">
   </picture>
 </p>
 
 <h1 align="center">Yapay Zeka Güvenliği Kaynakları</h1>
 
 <p align="center">
-  <strong>Türkçe açıklamalı, küratörlü ve CI ile doğrulanan yapay zeka güvenliği kaynak listesi.</strong><br>
-  Prompt injection, jailbreak, red teaming, guardrail, ajan/MCP güvenliği, RAG güvenliği, tedarik zinciri ve doğrulanmış gerçek dünya olayları.
+  <strong>Türkçe açıklamalı, küratörlü ve CI ile denetlenen yapay zeka güvenliği kaynak listesi.</strong><br>
+  Prompt injection, jailbreak, red teaming, guardrail, ajan/MCP güvenliği, RAG güvenliği, tedarik zinciri ve belgelenmiş gerçek olaylar.
 </p>
 
-<p align="center"><em>Curated, CI-verified AI/LLM security resource list with Turkish annotations — <a href="#in-english">English summary below</a>.</em></p>
+<p align="center"><em>Curated, CI-checked AI/LLM security resource list with Turkish annotations — <a href="#in-english">English summary below</a>.</em></p>
 
 <p align="center">
   <a href="https://github.com/fevziegeyurtsevenler/awesome-ai-security-tr/actions/workflows/dogrulama.yml"><img alt="doğrulama" src="https://github.com/fevziegeyurtsevenler/awesome-ai-security-tr/actions/workflows/dogrulama.yml/badge.svg"></a>
@@ -34,21 +34,21 @@
 
 ---
 
-Türkçe yapay zeka güvenliği için **kaynak dizini**. İngilizce awesome-list'ler var. Ama her kaynağın yanında **neden orada olduğunu Türkçe anlatan** ve ölü linkleri otomatik tarayan bir liste yoktu.
+Yapay zeka güvenliği için Türkçe **kaynak dizini**. Bu alandaki listelerin çoğu İngilizce. Burada **her kaynağın yanında neden listede olduğu yazıyor**. Bağlantılar her hafta taranıyor.
 
-**Buradaki her girdi bir insan tarafından açılıp okundu.** Çıplak link kabul edilmiyor, aynı kaynak iki bölüme konmuyor; CI ikisini de zorunlu kılıyor.
+Açıklamasız link kabul edilmiyor, aynı kaynak iki bölüme konmuyor. İkisini de CI denetliyor.
 
-> ⭐ İşine yaradıysa **yıldızla**. Yeni eklenenler GitHub akışına düşer, liste de Türkçe kaynak arayan başkalarının karşısına daha sık çıkar.
+> ⭐ İşine yaradıysa **yıldızla**. Listeyi sonra kolayca bulursun, Türkçe kaynak arayan başkalarının karşısına da daha sık çıkar.
 
 ## Nereden başlamalı?
 
 | Durumun | Git |
 |---|---|
-| **Alana yeni giriyorum** | [Prompt Injection](kaynaklar/01-prompt-injection.md) → [Eğitim ve Lab](kaynaklar/09-egitim-lab-ctf.md) → [Gandalf](https://gandalf.lakera.ai/) ile ilk kırma denemeni yap |
+| **Alana yeni giriyorum** | [Prompt Injection](kaynaklar/01-prompt-injection.md) → [Eğitim ve Lab](kaynaklar/09-egitim-lab-ctf.md) → [Gandalf: Agent Breaker](https://play.lakera.ai/agent-breaker) ile ilk denemeni yap |
 | **Uygulamamı güvene almam lazım** | [Değerlendirme ve Standartlar](kaynaklar/04-degerlendirme-standartlar.md) → [Guardrail ve Savunma](kaynaklar/03-guardrail-savunma.md) → [RAG ve Uygulama Güvenliği](kaynaklar/07-rag-uygulama-guvenligi.md) |
-| **Ajan/MCP sistemi kuruyorum** | [Ajan, Araç ve MCP Güvenliği](kaynaklar/06-agent-mcp-guvenligi.md) → ölümcül üçlü kontrolü |
-| **Türkçe özelinde ne değişiyor?** | [Türkçe Kaynaklar ve Veri Setleri](kaynaklar/08-turkce-kaynaklar-veri-setleri.md) — ölçülmüş bulgular aşağıda |
-| **Bu gerçekten yaşandı mı?** | [Gerçek Dünya Olayları](kaynaklar/10-gercek-dunya-olaylari.md) — CVE'li, post-mortem'li doğrulanmış vakalar |
+| **Ajan/MCP sistemi kuruyorum** | [Ajan, Araç ve MCP Güvenliği](kaynaklar/06-agent-mcp-guvenligi.md) → sistemini "ölümcül üçlü" (özel veri, güvenilmeyen içerik, dışarı iletişim) açısından kontrol et |
+| **Türkçe özelinde ne değişiyor?** | [Türkçe Kaynaklar ve Veri Setleri](kaynaklar/08-turkce-kaynaklar-veri-setleri.md) — Türkçe için ölçülmüş bulgular ve veri setleri |
+| **Bu gerçekten yaşandı mı?** | [Gerçek Dünya Olayları](kaynaklar/10-gercek-dunya-olaylari.md) — CVE kaydı ya da olay sonrası raporu olan vakalar |
 | **Sıralı bir öğrenme planı istiyorum** | Bu liste "ne var" der; sıra için [LLM Security Roadmap](https://github.com/fevziegeyurtsevenler/LLM-Security-Roadmap) |
 
 ## Bölümler
@@ -63,18 +63,16 @@ Türkçe yapay zeka güvenliği için **kaynak dizini**. İngilizce awesome-list
 | 06 | [Ajan, Araç ve MCP Güvenliği](kaynaklar/06-agent-mcp-guvenligi.md) | Ölümcül üçlü, tool poisoning, yetki sınırlama, ajan denetimi | 31 |
 | 07 | [RAG ve Uygulama Güvenliği](kaynaklar/07-rag-uygulama-guvenligi.md) | Bilgi tabanı zehirlenmesi, vektör veritabanı, veri sızıntısı, API katmanı | 29 |
 | 08 | [Türkçe Kaynaklar ve Veri Setleri](kaynaklar/08-turkce-kaynaklar-veri-setleri.md) | Türkçeye özgü ölçümler, veri setleri, KVKK, yerel model ve kurumlar | 33 |
-| 09 | [Eğitim, Lab ve CTF](kaynaklar/09-egitim-lab-ctf.md) | Oynanabilir laboratuvarlar, yarışmalar, kurslar, bug bounty | 35 |
-| 10 | [Gerçek Dünya Olayları](kaynaklar/10-gercek-dunya-olaylari.md) | Doğrulanmış olaylar, CVE'ler ve post-mortem analizleri | 22 |
+| 09 | [Eğitim, Lab ve CTF](kaynaklar/09-egitim-lab-ctf.md) | Oynanabilir laboratuvarlar, yarışmalar, kurslar, bug bounty | 33 |
+| 10 | [Gerçek Dünya Olayları](kaynaklar/10-gercek-dunya-olaylari.md) | Belgelenmiş olaylar, CVE'ler ve olay sonrası analizler | 22 |
 
 Her kaynak tek bir bölümde durur. Başka bir bölümü de ilgilendiriyorsa orada `Ayrıca bkz.` satırıyla gösterilir, iki kez sayılmaz.
 
 ## Neden Türkçe için ayrı bir liste?
 
-Bir guardrail'in İngilizcede iyi olması Türkçede de iyi olduğu anlamına gelmiyor. Bu yüzden Türkçe için ayrı bir ölçüm gerekir.
+Bir guardrail'in İngilizcede iyi çalışması, Türkçede de iyi çalışacağını göstermez. Türkçe için ayrı ölçüm gerekir. 08. bölüm bu yüzden ayrı duruyor.
 
-Bağımsız, hakemli bir karşılaştırma için: [Benchmarking Prompt Injection Attacks on LLMs: Turkish Vulnerability Assessment](https://doi.org/10.3390/app16136740) — 790 Türkçe istem, 55 model.
-
-Bu yüzden 08. bölüm ayrı duruyor: İngilizce için ölçülmüş hiçbir sonuç buraya doğrudan taşınmıyor.
+Bağımsız ve hakemli bir karşılaştırma: [Benchmarking Prompt Injection Attacks on LLMs: Turkish Vulnerability Assessment](https://doi.org/10.3390/app16136740) — 790 Türkçe istem, 55 model.
 
 ## Son eklenenler
 
@@ -109,12 +107,12 @@ Tüm liste [aranabilir sitede](https://fevziegeyurtsevenler.github.io/awesome-ai
 
 | Kontrol | Nasıl |
 |---|---|
-| Okunmamış kaynak yok | Her girdi "neden burada" sorusuna cevap veren 1-2 cümle Türkçe açıklama taşır; açıklamasız link CI'da reddedilir |
+| Açıklamasız kaynak yok | Her girdide "neden burada" sorusuna cevap veren 1-2 cümlelik Türkçe açıklama var; açıklamasız link CI'da reddedilir |
 | Kopya yok | Aynı URL iki bölümde girdi olarak duramaz (CI bloklar) |
-| Ölü link yok | Haftalık [lychee](https://github.com/lycheeverse/lychee) taraması; kırık link bulunursa bakım issue'su açılır |
+| Ölü linkler taranıyor | Haftalık [lychee](https://github.com/lycheeverse/lychee) taraması; kırık link bulunursa bakım issue'su açılır |
 | Şişme yok | Bölüm başına 15-40 kaynak; liste eklendikçe değil, elendikçe değer kazanıyor |
 | Çıkar çatışması görünür | Kendi araçlarımız 🔧 rozetiyle işaretli; katkıcının kendi aracını eklediği PR'larda bu açıkça belirtilir |
-| İddialar kaynakta var | Açıklamadaki sayılar kaynağın kendisiyle karşılaştırılarak incelenir; kaynağın kendi çekincesi açıklamada tutulur |
+| Sayılar kaynaktan | Açıklamadaki sayılar kaynağın kendisiyle karşılaştırılır; kaynağın kendi çekincesi açıklamada tutulur. Hata görürsen [bildir](https://github.com/fevziegeyurtsevenler/awesome-ai-security-tr/issues) |
 
 ## Katkı
 
@@ -123,7 +121,7 @@ Bölüm sahibi, atama, sıra yok. **İstediğin bölüme, istediğin zaman PR at
 **[CONTRIBUTING.md](CONTRIBUTING.md)'yi oku.** Özet:
 
 - Her linkin yanında **1-2 cümle Türkçe açıklama** olacak — çıplak link CI'da reddedilir
-- Eklediğin kaynağı **açıp okumuş olacaksın** (listeyi bir dil modeline doldurtmak yasak)
+- Eklediğin kaynağı **açıp okumuş olacaksın**; açıklamadaki her bilgiyi kaynaktan sen doğrularsın
 - Kaynak listede zaten varsa yenisini ekleme; CI kopyayı yakalar
 - Küçük ve odaklı PR'lar daha hızlı incelenir
 - Bölüm başına 15-40 kaynak; şişme awesome-list'leri öldürür
@@ -143,13 +141,13 @@ Bu liste bir dizin. Konuları sırayla ve derinlemesine anlatan Türkçe rehberl
 - [Prompt Injection Nedir?](https://github.com/fevziegeyurtsevenler/Prompt-Injection-Nedir) — en kritik zafiyetin Türkçe işlenişi
 - [OWASP LLM Top 10 Türkçe](https://github.com/fevziegeyurtsevenler/OWASP-LLM-TOP-10-TURKCE) — standardın Türkçe kapsamlı rehberi
 - [LLM Security Roadmap](https://github.com/fevziegeyurtsevenler/LLM-Security-Roadmap) — sıfırdan uzmanlığa 7 aşamalı öğrenme planı
-- [Türkçe Siber Güvenlik Kaynakları](https://github.com/fevziegeyurtsevenler/turkce-siber-guvenlik-kaynaklari) — yapay zekâ dışındaki genel siber güvenlik için Türkçe liste
+- [Türkçe Siber Güvenlik Kaynakları](https://github.com/fevziegeyurtsevenler/turkce-siber-guvenlik-kaynaklari) — yapay zeka dışındaki genel siber güvenlik için Türkçe liste
 - [LLM Security Akademi](https://ai.altaysec.com.tr) — öğrenme yolları, modüller ve uygulamalı lablar
-- [AI Security Öğrenme Rehberi](https://altaysec.com.tr/arastirmalar/ai-security-ogrenme-rehberi) ve [AltaySec Araştırmalar](https://altaysec.com.tr/arastirmalar/) — Türkçe yapay zekâ güvenliği yazıları
+- [AI Security Öğrenme Rehberi](https://altaysec.com.tr/arastirmalar/ai-security-ogrenme-rehberi) ve [AltaySec Araştırmalar](https://altaysec.com.tr/arastirmalar/) — Türkçe yapay zeka güvenliği yazıları
 
 ## In English
 
-**What this is:** a curated index of ~300 AI/LLM security resources — prompt injection, jailbreaks and red teaming, guardrails, evaluation standards (OWASP, MITRE ATLAS, NIST), model supply chain, agent/MCP security, RAG security, training labs and CTFs, and verified real-world incidents. Most linked resources are in English; every entry carries a short Turkish note on *why it is listed*, and CI rejects bare links and duplicates.
+**What this is:** a curated index of ~300 AI/LLM security resources — prompt injection, jailbreaks and red teaming, guardrails, evaluation standards (OWASP, MITRE ATLAS, NIST), model supply chain, agent/MCP security, RAG security, training labs and CTFs, and documented real-world incidents. Most linked resources are in English; every entry carries a short Turkish note on *why it is listed*, and CI rejects bare links and duplicates.
 
 **Why it may be useful even if you don't read Turkish:** [section 08](kaynaklar/08-turkce-kaynaklar-veri-setleri.md) collects measured, open-data results showing that guardrails tuned on English fail differently on Turkish — e.g. Turkish case folding (`"İGNORE".lower() != "ignore"`) bypassing naive keyword filters, guard models over-refusing benign Turkish prompts. If you build multilingual LLM products, that section is the reason this list exists. The [searchable site](https://fevziegeyurtsevenler.github.io/awesome-ai-security-tr/) works well with your browser's built-in translation.
 

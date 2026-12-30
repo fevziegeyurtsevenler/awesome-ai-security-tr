@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Yapay Zeka Güvenliği Kaynakları — Türkçe açıklamalı, küratörlü, CI ile doğrulanan liste">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Yapay Zeka Güvenliği Kaynakları — Türkçe açıklamalı, küratörlü, CI ile denetlenen liste">
   <!-- GitHub "Social preview" görseli (Settings → General → Social preview).
        PNG'si: rsvg-convert -w 1280 -h 640 varlik/sosyal-onizleme.svg -o varlik/sosyal-onizleme.png
        Kaynak sayısı burada sabit yazılı; büyük değişimde güncelle. -->
@@ -59,7 +59,7 @@
   <!-- sayılar -->
   <g font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
     <g transform="translate(252 496)">
-      <text fill="#f8fafc" font-size="46" font-weight="700">309</text>
+      <text fill="#f8fafc" font-size="46" font-weight="700">300+</text>
       <text y="34" fill="#94a3b8" font-size="19">kaynak</text>
     </g>
     <g transform="translate(442 496)">

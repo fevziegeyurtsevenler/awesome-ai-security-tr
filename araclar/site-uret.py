@@ -62,7 +62,7 @@ YAYIN_TARIHLERI = {
 
 SITE_ADI = "Yapay Zeka Güvenliği Kaynakları"
 SITE_ACIKLAMA = (
-    "Türkçe açıklamalı, küratörlü ve CI ile doğrulanan yapay zeka güvenliği "
+    "Türkçe açıklamalı, küratörlü ve CI ile denetlenen yapay zeka güvenliği "
     "kaynak kılavuzu: prompt injection, jailbreak, red teaming, guardrail, "
     "ajan/MCP güvenliği, RAG güvenliği ve model tedarik zinciri."
 )
@@ -121,7 +121,7 @@ META = {
     ),
     "10-gercek-dunya-olaylari": (
         "Gerçek Dünya Olayları",
-        "Doğrulanmış yapay zeka güvenlik olayları ve post-mortem analizleri: "
+        "Belgelenmiş yapay zeka güvenlik olayları ve olay sonrası analizler: "
         "ajan sandbox kaçışları, MCP zafiyetleri, chatbot istismarları ve "
         "platform ihlalleri.",
     ),
@@ -473,10 +473,11 @@ JS = r"""
 
 
 def satir_ici(metin: str) -> str:
-    """Girdi açıklamasındaki `kod` ve **kalın** işaretlerini HTML'e çevirir."""
+    """Girdi açıklamasındaki `kod`, **kalın** ve [bağlantı](url) işaretlerini HTML'e çevirir."""
     p = html.escape(metin)
     p = re.sub(r"`([^`]+)`", r"<code>\1</code>", p)
     p = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", p)
+    p = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2" rel="noopener">\1</a>', p)
     return p
 
 
@@ -590,11 +591,14 @@ def sayfa(*, baslik, aciklama, govde, yol, jsonld):
 <meta property="og:title" content="{html.escape(tam_baslik)}">
 <meta property="og:description" content="{html.escape(aciklama)}">
 <meta property="og:url" content="{kanonik}">
-<meta property="og:image" content="{TABAN_URL}/afis.svg">
+<meta property="og:image" content="{TABAN_URL}/onizleme.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Yapay Zeka Güvenliği Kaynakları: Türkçe açıklamalı kaynak listesi">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{html.escape(tam_baslik)}">
 <meta name="twitter:description" content="{html.escape(aciklama)}">
-<meta name="twitter:image" content="{TABAN_URL}/afis.svg">
+<meta name="twitter:image" content="{TABAN_URL}/onizleme.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>🛡️</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -645,6 +649,8 @@ def uret():
     (CIKTI / "afis.svg").write_text(
         (KOK / "varlik" / "afis-koyu.svg").read_text(encoding="utf-8"), encoding="utf-8"
     )
+    # Paylaşım görseli: sosyal ağlar SVG göstermez, PNG gerekir.
+    (CIKTI / "onizleme.png").write_bytes((KOK / "varlik" / "sosyal-onizleme.png").read_bytes())
 
     # --- arama indeksi ---
     indeks = []
@@ -690,13 +696,13 @@ def uret():
     kategori_listesi = ", ".join(b["ad"] for b in bolumler)
     SSS = [
         ("Bu dizin nedir?",
-         "Türkçe açıklamalı, küratörlü ve CI ile doğrulanan bir yapay zeka güvenliği "
+         "Türkçe açıklamalı, küratörlü ve CI ile denetlenen bir yapay zeka güvenliği "
          "kaynak kılavuzu. Prompt injection, jailbreak, red teaming, guardrail, ajan/MCP "
          "güvenliği, RAG güvenliği ve model tedarik zinciri gibi konularda seçilmiş "
          "kaynakları tek yerde toplar."),
         ("Dizinde kaç kaynak var?",
-         f"Şu an {toplam} kaynak, {len(bolumler)} bölüm hâlinde düzenli. Her kaynak "
-         "listeye eklenmeden önce açılıp okundu ve ölü linkler CI ile haftalık taranıyor."),
+         f"Şu an {toplam} kaynak, {len(bolumler)} bölüm hâlinde düzenli. Her "
+         "kaynağın yanında neden listede olduğu yazıyor, ölü linkler de her hafta taranıyor."),
         ("Hangi bölümler ve kategoriler var?",
          f"{len(bolumler)} bölüm var: {kategori_listesi}."),
         ("Nasıl katkı sağlanır?",
@@ -725,12 +731,12 @@ def uret():
   <p class="can can-6"><span class="kanit-sonuc">filtre atlandı</span></p>
   <h1 class="can can-2">Yapay zeka güvenliği kaynakları</h1>
   <p class="tez-alt can can-3">Türkçe noktalı İ küçültüldüğünde İngilizce <code>ignore</code> ile eşleşmiyor;
-     kelime listesine dayanan filtre saldırıyı göremiyor. <b>İngilizce için ölçülmüş hiçbir güvenlik sonucu
-     Türkçeye doğrudan taşınmıyor</b> — bu kılavuz o boşluğu kapatmak için var.</p>
+     kelime listesine dayanan filtre saldırıyı göremiyor. <b>İngilizcede alınan bir güvenlik sonucu
+     Türkçe için de geçerli sayılamaz</b> — bu kılavuz o boşluğu kapatmak için var.</p>
   <p class="kunye can can-4">
     <span><b>{toplam}</b> kaynak</span>
     <span><b>{len(bolumler)}</b> bölüm</span>
-    <span>her biri <b>açılıp okundu</b></span>
+    <span>her biri <b>açıklamalı</b></span>
     <span>ölü linkler <b>haftalık</b> taranıyor</span>
   </p>
 </div></section>

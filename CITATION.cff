@@ -3,7 +3,7 @@ title: "Yapay Zeka Güvenliği Kaynakları (awesome-ai-security-tr)"
 message: "Bu listeyi kullanırsanız lütfen aşağıdaki gibi atıf verin."
 type: dataset
 abstract: >-
-  Türkçe açıklamalı, küratörlü ve sürekli entegrasyonla doğrulanan bir yapay
+  Türkçe açıklamalı, küratörlü ve sürekli entegrasyonla denetlenen bir yapay
   zeka güvenliği kaynak dizini. Prompt injection, jailbreak, red teaming,
   guardrail, ajan/MCP güvenliği, RAG güvenliği ve model tedarik zinciri
   başlıklarında her kaynağın neden listelendiğini Türkçe açıklar.
